@@ -1,0 +1,15 @@
+name: Regain
+version: "${version}"
+main: regain.RegainPlugin
+api-version: "26.3"
+folia-supported: true
+description: Lets the land nobody built on grow back, and keeps every build.
+dependencies:
+  server:
+    WorldEdit: {load: BEFORE, required: false, join-classpath: true}
+    WorldGuard: {load: BEFORE, required: false, join-classpath: true}
+    GriefPrevention: {load: BEFORE, required: false, join-classpath: true}
+permissions:
+  regain.admin:
+    description: Use /regain
+    default: op

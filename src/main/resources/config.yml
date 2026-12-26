@@ -1,0 +1,24 @@
+# After a change: /regain reload, then a new /regain scan.
+# Après un changement : /regain reload, puis un nouveau /regain scan.
+
+# Land where players spent more than this many minutes stays, built on or not.
+# Un terrain où des joueurs ont passé plus de minutes que ça reste, construit ou non.
+lived-minutes: 5
+
+# This many chunks around every build and every claim stay too.
+# Autant de chunks autour de chaque construction et de chaque terrain protégé restent aussi.
+margin: 2
+
+# This many chunks around the world spawn stay. The main island of the End always stays.
+# Autant de chunks autour du spawn restent. L'île principale de l'End reste toujours.
+around-spawn: 10
+
+# Places to keep whatever is there. World, then the block x and z of two opposite corners.
+# Endroits à garder quoi qu'il y ait. Monde, puis x et z en blocs de deux coins opposés.
+#   - world -500 -500 500 500
+keep: []
+
+# With a datapack that adds land of its own: blocks it uses that are not a sign of a player.
+# Avec un datapack qui ajoute son propre terrain : ses blocs qui ne trahissent pas un joueur.
+#   - mossy_stone_bricks
+natural-blocks: []
